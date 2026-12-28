@@ -2,6 +2,8 @@
 
 The James Webb Space Telescope has looked at many small, icy worlds out around Neptune and beyond, and the images are public. I used Claude to search them for two things: bright moons, and gas leaking into space.
 
+This is where my first find with vibe astronomy came from: a possible moon of [2004 NT33](checks/NT33-summary/README.md). It turned out Krishiv Thakuria had [posted it](https://skydex.org/2004-nt33-companion) just before me. Since then I've found new things, which you can see on my [skydex](https://skydex.org/u/naelissegal) and [earthdex](https://earthdex.org/u/naelissegal) profiles.
+
 The analysis was done by an AI (Claude), and has not been confirmed by a professional astronomer.
 
 ## Finding bright moons
